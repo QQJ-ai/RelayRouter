@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#03050d"><title>2027 元旦 · 同一秒跨年 · 流星版｜RelayRouter</title>
+<meta name="description" content="30 秒飞过灯海与星河。跟着鼓点倒数，点亮零点烟花，拖动流星。RelayRouter 出品，QQJ 制作。">
+<link rel="icon" type="image/svg+xml" href="../icon.svg">
+<link rel="canonical" href="https://qqj-ai.github.io/ai-story/newyear-comet/">
+<meta property="og:title" content="2027 元旦 · 同一秒跨年 · 流星版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:description" content="打开声音，跟着鼓点倒数。点亮烟花，放飞心愿，拖动流星。">
+<meta property="og:url" content="https://qqj-ai.github.io/ai-story/newyear-comet/">
+<meta property="og:image" content="https://qqj-ai.github.io/ai-story/newyear-comet/cover.jpg">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="poster.webp">
+<link rel="stylesheet" href="film.min.css">
+<style id="fonts"></style></head>
+<body>
+<main id="stage" class="cover" aria-label="2027 元旦互动贺片">
+ <div id="screen">
+  <canvas id="film" width="1600" height="900" role="img" aria-label="2027 元旦"></canvas>
+  <img id="poster" src="poster.webp" alt="2027 元旦" draggable="false">
+  <div id="start">
+   <button id="soundPlay" disabled><svg viewBox="0 0 24 24"><path d="M6 3.6Q6 1.5 8.1 2.7L21 10.4Q23 12 21 13.6L8.1 21.3Q6 22.5 6 20.4Z" fill="currentColor" stroke="none"/></svg>有声播放</button>
+   <button id="silentPlay" disabled>静音播放</button>
+  </div>
+  <div id="help" aria-hidden="true"><span></span><em></em></div>
+  <div id="dock">
+   <input id="track" type="range" min="0" max="30" value="0" step="0.01" aria-label="播放进度">
+   <div id="rail"><div id="fill"></div><div id="marks"></div></div>
+   <div id="buttons">
+   <button id="prev" title="上一幕（←）" aria-label="上一幕"><svg viewBox="0 0 24 24"><path d="M19 12H4m7-7-7 7 7 7"/></svg></button>
+   <button id="play" aria-label="播放或暂停" title="播放或暂停（空格）"><svg viewBox="0 0 24 24" class="pauseIcon"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg><svg class="playIcon" viewBox="0 0 24 24"><path d="M6 4L20 12 6 20Z" fill="currentColor"/></svg><svg class="replayIcon" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.1 7M3 4v7h7"/></svg></button>
+   <button id="next" title="下一幕（→）" aria-label="下一幕"><svg viewBox="0 0 24 24"><path d="M5 12h15m-7-7 7 7-7 7"/></svg></button>
+   <div id="clock"><span id="elapsed">00:00</span><i>/</i>00:30</div>
+   <div class="gap"></div>
+   <button id="sound" aria-label="静音" title="切换声音（M）"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="speaker" d="M16 8c2 2.4 2 5.6 0 8m3-11c4 4 4 10 0 14"/><path class="mute" d="m16 9 6 6m0-6-6 6"/></svg></button>
+   <button id="browse" aria-label="分幕预览" title="分幕预览（G）"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z"/></svg></button>
+   <button id="expand" aria-label="全屏" title="切换全屏（F）"><svg viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></svg></button>
+   </div>
+  </div>
+ </div>
+ <section id="overview" hidden aria-label="分幕预览">
+  <div id="top"><h2>分幕预览</h2><button id="quality" aria-label="切换画质"></button><button id="close" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
+  <div id="grid"></div>
+ </section>
+</main>
+<script defer src="media.min.js"></script><script defer src="film.min.js"></script></body></html>
