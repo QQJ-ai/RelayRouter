@@ -19,7 +19,8 @@
 <meta name="twitter:title" content="人工智能的由来与未来 · RelayRouter">
 <meta name="twitter:description" content="从机器认出一个字，到帮你安排一天。打开声音，点一点画面，左右滑动探索 16 幕互动故事。">
 <meta name="twitter:image" content="https://qqj-ai.github.io/ai-story/cover.png">
-<link rel="stylesheet" href="./film.min.css"><!-- Libraries and fonts
+<link rel="preload" as="image" fetchpriority="high" href="./ai-assets/7189c03064c87237.webp">
+<link rel="stylesheet" href="./film.min.css?v=cfccae8c023af333"><!-- Libraries and fonts
 The MIT License
 
 Copyright © 2010-2025 three.js authors
@@ -421,7 +422,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </head>
 <body>
 <main id="stage" class="idle" tabindex="-1" aria-label="人工智能的由来与未来">
-<div id="film"><div id="visual"><canvas id="gl"></canvas></div><div class="screen" id="screen"><div id="shade" class="shade"></div><div id="copy" class="copy"></div><section id="extra" class="extra"></section></div><div id="bridge" aria-hidden="true"></div></div>
+<div id="film" style="background:center / cover no-repeat url(./ai-assets/7189c03064c87237.webp)"><div id="visual"><canvas id="gl"></canvas></div><div class="screen" id="screen"><div id="shade" class="shade"></div><div id="copy" class="copy"></div><section id="extra" class="extra"></section></div><div id="bridge" aria-hidden="true"></div></div>
 <div id="chapter"></div>
 <div id="gesture">左右滑动切换场景</div>
 
@@ -434,4 +435,4 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div></nav>
 <dialog id="panel"></dialog>
 </main>
-<script defer src="./film.min.js"></script></body></html>
+<script id="app" data-visual="./visual.min.js?v=e168c1d66487fede" defer src="./film.min.js?v=73b244f9161df785"></script></body></html>
