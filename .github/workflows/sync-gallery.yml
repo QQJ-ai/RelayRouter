@@ -1,0 +1,50 @@
+name: 同步作品集
+on:
+  page_build:
+  workflow_dispatch:
+  push:
+    branches: [showcase]
+    paths:
+      - .github/workflows/sync-gallery.yml
+      - .github/sync_gallery.py
+  schedule:
+    - cron: '23 */6 * * *'
+
+concurrency:
+  group: public-gallery-preview
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    if: github.repository == 'QQJ-ai/ai-story' && (github.event_name == 'page_build' || github.ref == 'refs/heads/showcase')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: showcase
+      - name: 准备缩略图工具
+        run: |
+          if ! /usr/bin/python3 -I -c 'from PIL import Image, ImageDraw, ImageOps, features; assert features.check("webp")'; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends python3-pil
+          fi
+      - name: 等待新版本分发到站点
+        if: github.event_name == 'page_build'
+        run: sleep 25
+      - name: 读取已发布的作品并生成预览
+        run: /usr/bin/python3 -I .github/sync_gallery.py
+      - name: 仅在展示内容变化时更新首页
+        run: |
+          git add -- .github/README.md .github/gallery
+          if git diff --cached --quiet; then
+            echo "首页已是最新版本。"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "从已发布的作品集同步仓库首页"
+          git push origin HEAD:showcase
