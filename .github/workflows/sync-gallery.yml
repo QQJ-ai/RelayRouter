@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   sync:
-    if: github.repository == 'QQJ-ai/ai-story' && (github.event_name == 'page_build' || github.ref == 'refs/heads/showcase')
+    if: github.repository == 'QQJ-ai/RelayRouter' && (github.event_name == 'page_build' || github.ref == 'refs/heads/showcase')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:

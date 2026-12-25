@@ -18,9 +18,9 @@ from PIL import Image, ImageDraw, ImageOps
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / 'gallery'
-SITE = 'https://qqj-ai.github.io/ai-story/'
+SITE = 'https://qqj-ai.github.io/RelayRouter/'
 GALLERY = SITE + 'gallery/'
-CDN = 'https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@'
+CDN = 'https://cdn.jsdelivr.net/gh/QQJ-ai/RelayRouter@'
 MEDIA = CDN + 'ASSET_REVISION/.github/gallery/'
 PENDING = ROOT / 'README.pending'
 README = ROOT / 'README.md'
@@ -42,7 +42,7 @@ def load(ref):
         url += ('&' if '?' in url else '?') + 'publish=' + os.environ['GITHUB_RUN_ID']
     if len(sys.argv) == 2:  # Test against a local copy of the published site.
         root = Path(sys.argv[1]).resolve()
-        path = (root / urlsplit(url).path.removeprefix('/ai-story/')).resolve()
+        path = (root / urlsplit(url).path.removeprefix('/RelayRouter/')).resolve()
         if not path.is_relative_to(root):
             raise ValueError('Unexpected file path')
         return (path / 'index.html' if path.is_dir() else path).read_bytes()
