@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://qqj-ai.github.io/ai-story/gallery/"><img src="gallery/collection.svg?v=5f81b3023111" width="100%" alt="作品集 · 打开网页版，搜索、筛选或收藏作品"></a>
+  <a href="https://qqj-ai.github.io/ai-story/gallery/"><img src="https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/collection.svg?v=5f81b3023111" width="100%" alt="作品集 · 打开网页版，搜索、筛选或收藏作品"></a>
 </p>
 
 <p align="center">

@@ -12,6 +12,7 @@ from pathlib import Path
 from time import sleep
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
+from xml.etree import ElementTree
 
 from PIL import Image, ImageDraw, ImageOps
 
@@ -189,8 +190,10 @@ def publish():
         raise ValueError('Missing preview frame')
     svg = (frame + marker + '\n' + category_bar(works) + '\n<g mask="url(#rim)">\n' +
            rail(works, False) + '\n' + rail(works, True) + '\n</g></g></svg>\n').encode()
+    # Reject malformed XML before replacing any of the published files.
+    ElementTree.fromstring(svg)
     md = f"""<p align="center">
-  <a href="{GALLERY}"><img src="gallery/collection.svg?v={version(svg)}" width="100%" alt="作品集 · 打开网页版，搜索、筛选或收藏作品"></a>
+  <a href="{GALLERY}"><img src="{MEDIA}collection.svg?v={version(svg)}" width="100%" alt="作品集 · 打开网页版，搜索、筛选或收藏作品"></a>
 </p>
 
 <p align="center">
