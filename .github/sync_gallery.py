@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / 'gallery'
 SITE = 'https://qqj-ai.github.io/ai-story/'
 GALLERY = SITE + 'gallery/'
+MEDIA = 'https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/'
 TOOL = 'https://www.relayrouter.app/register?channel=c_v5ynsuqi'
 MARK = '<!-- catalogue -->'
 STEP = 352
@@ -178,7 +179,7 @@ def publish():
         title, href, summary = (escape(w[k]) for k in ('title', 'film', 'description'))
         video = f'　<a href="{escape(w["video"])}">观看 4K ↗</a>' if 'video' in w else ''
         label = '进入互动' if video else '打开作品'
-        rows.append(f'<tr>\n<td width="30%"><a href="{href}"><img src="gallery/{cover}?v={version(w["first"])}" width="260" alt="{title}"></a></td>\n'
+        rows.append(f'<tr>\n<td width="30%"><a href="{href}"><img src="{MEDIA}{cover}?v={version(w["first"])}" width="260" alt="{title}"></a></td>\n'
                     f'<td width="70%"><a href="{href}"><strong>{title}</strong></a>　<sub>{detail}</sub><br>\n'
                     f'{summary}<br>\n<a href="{href}">{label} ↗</a>{video}</td>\n</tr>')
 
@@ -203,7 +204,7 @@ def publish():
 </table>
 
 <p align="center">
-  <a href="{TOOL}"><picture><source media="(prefers-color-scheme: dark)" srcset="gallery/brand-night.png"><img width="152" src="gallery/brand.png" alt="RelayRouter"></picture></a>
+  <a href="{TOOL}"><picture><source media="(prefers-color-scheme: dark)" srcset="{MEDIA}brand-night.png"><img width="152" src="{GALLERY}brand.png" alt="RelayRouter"></picture></a>
   <br><sub>QQJ 制作　·　建议佩戴耳机观看</sub>
 </p>
 """
