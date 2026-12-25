@@ -37,14 +37,22 @@ jobs:
         run: sleep 25
       - name: 读取已发布的作品并生成预览
         run: /usr/bin/python3 -I .github/sync_gallery.py
-      - name: 仅在展示内容变化时更新首页
+      - name: 先发布图片，首页继续使用上一个已验证的版本
         run: |
-          git add -- .github/README.md .github/gallery
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- .github/gallery
+          if ! git diff --cached --quiet; then
+            git commit -m "生成新的作品集动图和封面"
+            git push origin HEAD:showcase
+          fi
+      - name: 逐张核对缓存图片，全部通过后再更新首页
+        run: |
+          /usr/bin/python3 -I .github/sync_gallery.py --activate "$(git rev-parse HEAD)"
+          git add -- .github/README.md
           if git diff --cached --quiet; then
             echo "首页已是最新版本。"
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "从已发布的作品集同步仓库首页"
           git push origin HEAD:showcase

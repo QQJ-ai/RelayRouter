@@ -20,7 +20,10 @@ ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / 'gallery'
 SITE = 'https://qqj-ai.github.io/ai-story/'
 GALLERY = SITE + 'gallery/'
-MEDIA = 'https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/'
+CDN = 'https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@'
+MEDIA = CDN + 'ASSET_REVISION/.github/gallery/'
+PENDING = ROOT / 'README.pending'
+README = ROOT / 'README.md'
 TOOL = 'https://www.relayrouter.app/register?channel=c_v5ynsuqi'
 MARK = '<!-- catalogue -->'
 STEP = 352
@@ -207,19 +210,63 @@ def publish():
 </table>
 
 <p align="center">
-  <a href="{TOOL}"><picture><source media="(prefers-color-scheme: dark)" srcset="{MEDIA}brand-night.png"><img width="152" src="{GALLERY}brand.png" alt="RelayRouter"></picture></a>
+  <a href="{TOOL}"><picture><source media="(prefers-color-scheme: dark)" srcset="{MEDIA}brand-night.png"><img width="152" src="{MEDIA}brand.png" alt="RelayRouter"></picture></a>
   <br><sub>QQJ 制作　·　建议佩戴耳机观看</sub>
 </p>
 """
     for filename, data in assets.items():
         (ASSETS / filename).write_bytes(data)
     artwork.write_bytes(svg)
-    (ROOT / 'README.md').write_bytes(md.encode())
+    PENDING.write_bytes(md.encode())
     for old in ASSETS.glob('*.webp'):
         if old.name not in assets and re.fullmatch(r'[a-z0-9_-]+\.webp', old.name):
             old.unlink()
     print(f'Synced {len(works)} works, {len(set(w["category"] for w in works))} categories, {len(svg)} bytes')
 
 
+def check_cached(url, asset):
+    expected = asset.read_bytes()
+    mime = {'.webp': 'image/webp', '.svg': 'image/svg+xml', '.png': 'image/png'}[asset.suffix]
+    for attempt in range(4):
+        try:
+            req = Request(url, headers={'User-Agent': 'QQJ-ai-public-preview'})
+            with urlopen(req, timeout=20) as response:
+                if response.headers.get_content_type() != mime or response.read(len(expected) + 1) != expected:
+                    raise ValueError('Cached file differs from ' + asset.name)
+            return
+        except (OSError, ValueError):
+            if attempt == 3:
+                raise
+            sleep(3 * 2**attempt)
+
+
+def activate(revision):
+    if not re.fullmatch('[a-f0-9]{40}', revision):
+        raise ValueError('Invalid preview commit')
+    pending = PENDING.read_text(encoding='utf-8')
+    live = README.read_text(encoding='utf-8')
+    normalized = re.sub(re.escape(CDN) + r'[a-f0-9]{40}/\.github/gallery/', MEDIA, live)
+    if normalized == pending:
+        print('Existing preview still matches the gallery.')
+        PENDING.unlink()
+        return
+    base = CDN + revision + '/.github/gallery/'
+    updated = pending.replace(MEDIA, base)
+    urls = re.findall(r'(?:src|srcset)="([^"]+)"', updated)
+    if not urls or not urls[0].startswith(base + 'collection.svg?'):
+        raise ValueError('Missing animated preview')
+    for url in urls:
+        name = urlsplit(url).path.rsplit('/', 1)[-1]
+        if not url.startswith(base) or not re.fullmatch(r'[a-zA-Z0-9_-]+\.(png|webp|svg)', name):
+            raise ValueError('Unexpected preview URL')
+        check_cached(url, ASSETS / name)
+    README.write_bytes(updated.encode())
+    PENDING.unlink()
+    print('Verified', len(urls), 'cached images before switching to', revision)
+
+
 if __name__ == '__main__':
-    publish()
+    if len(sys.argv) == 3 and sys.argv[1] == '--activate':
+        activate(sys.argv[2])
+    else:
+        publish()

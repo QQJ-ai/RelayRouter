@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://qqj-ai.github.io/ai-story/gallery/"><img src="https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/collection.svg?v=5f81b3023111" width="100%" alt="作品集 · 打开网页版，搜索、筛选或收藏作品"></a>
+  <a href="https://qqj-ai.github.io/ai-story/gallery/"><img src="https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@08b8a19bbb8de901e64cf0adb07cf818779faae9/.github/gallery/collection.svg?v=5f81b3023111" width="100%" alt="作品集 · 打开网页版，搜索、筛选或收藏作品"></a>
 </p>
 
 <p align="center">
@@ -9,37 +9,37 @@
 <table width="100%">
 <tbody>
 <tr>
-<td width="30%"><a href="https://qqj-ai.github.io/ai-story/moro/"><img src="https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/moro.webp?v=37cf682d1e27" width="260" alt="MORO 果序"></a></td>
+<td width="30%"><a href="https://qqj-ai.github.io/ai-story/moro/"><img src="https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@08b8a19bbb8de901e64cf0adb07cf818779faae9/.github/gallery/moro.webp?v=37cf682d1e27" width="260" alt="MORO 果序"></a></td>
 <td width="70%"><a href="https://qqj-ai.github.io/ai-story/moro/"><strong>MORO 果序</strong></a>　<sub>美食饮品 · 01:00</sub><br>
 左右滑动换杯，听冰块碰杯、气泡轻响。下滑翻阅调饮手记，把喜欢的口味加入试饮单。<br>
 <a href="https://qqj-ai.github.io/ai-story/moro/">进入互动 ↗</a>　<a href="https://qqj-ai.github.io/ai-story/moro/video/">观看 4K ↗</a></td>
 </tr>
 <tr>
-<td width="30%"><a href="https://qqj-ai.github.io/ai-story/wind-letter/"><img src="https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/wind.webp?v=779fbcfae3a6" width="260" alt="风的回信"></a></td>
+<td width="30%"><a href="https://qqj-ai.github.io/ai-story/wind-letter/"><img src="https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@08b8a19bbb8de901e64cf0adb07cf818779faae9/.github/gallery/wind.webp?v=779fbcfae3a6" width="260" alt="风的回信"></a></td>
 <td width="70%"><a href="https://qqj-ai.github.io/ai-story/wind-letter/"><strong>风的回信</strong></a>　<sub>自然治愈 · 00:11</sub><br>
 轻触送出一阵风，看星光顺着细线滑落，听蓝蝶振翅飞出信封。<br>
 <a href="https://qqj-ai.github.io/ai-story/wind-letter/">进入互动 ↗</a>　<a href="https://qqj-ai.github.io/ai-story/wind-letter/video/">观看 4K ↗</a></td>
 </tr>
 <tr>
-<td width="30%"><a href="https://qqj-ai.github.io/ai-story/flower-clock/"><img src="https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/clock.webp?v=c875590124fa" width="260" alt="环游花钟"></a></td>
+<td width="30%"><a href="https://qqj-ai.github.io/ai-story/flower-clock/"><img src="https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@08b8a19bbb8de901e64cf0adb07cf818779faae9/.github/gallery/clock.webp?v=c875590124fa" width="260" alt="环游花钟"></a></td>
 <td width="70%"><a href="https://qqj-ai.github.io/ai-story/flower-clock/"><strong>环游花钟</strong></a>　<sub>自然治愈 · 00:32</sub><br>
 拨动金针，让四季轮转。跟着两只小猫，跑过开满花的钟面。<br>
 <a href="https://qqj-ai.github.io/ai-story/flower-clock/">进入互动 ↗</a>　<a href="https://qqj-ai.github.io/ai-story/flower-clock/video/">观看 4K ↗</a></td>
 </tr>
 <tr>
-<td width="30%"><a href="https://qqj-ai.github.io/ai-story/newyear-comet/"><img src="https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/comet.webp?v=25e2601e708e" width="260" alt="同一秒跨年"></a></td>
+<td width="30%"><a href="https://qqj-ai.github.io/ai-story/newyear-comet/"><img src="https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@08b8a19bbb8de901e64cf0adb07cf818779faae9/.github/gallery/comet.webp?v=25e2601e708e" width="260" alt="同一秒跨年"></a></td>
 <td width="70%"><a href="https://qqj-ai.github.io/ai-story/newyear-comet/"><strong>同一秒跨年</strong></a>　<sub>节日庆典 · 00:30</sub><br>
 放飞一架纸飞机，穿过灯海与流星雨，和整座城市一起倒数。<br>
 <a href="https://qqj-ai.github.io/ai-story/newyear-comet/">进入互动 ↗</a>　<a href="https://qqj-ai.github.io/ai-story/newyear-comet/video/">观看 4K ↗</a></td>
 </tr>
 <tr>
-<td width="30%"><a href="https://qqj-ai.github.io/ai-story/newyear-2027/"><img src="https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/launch.webp?v=ac4e22add227" width="260" alt="等新年上线！"></a></td>
+<td width="30%"><a href="https://qqj-ai.github.io/ai-story/newyear-2027/"><img src="https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@08b8a19bbb8de901e64cf0adb07cf818779faae9/.github/gallery/launch.webp?v=ac4e22add227" width="260" alt="等新年上线！"></a></td>
 <td width="70%"><a href="https://qqj-ai.github.io/ai-story/newyear-2027/"><strong>等新年上线！</strong></a>　<sub>节日庆典 · 00:33</sub><br>
 撕下最后一页日历，跟着鼓点倒数，长按蓄力放烟花。<br>
 <a href="https://qqj-ai.github.io/ai-story/newyear-2027/">进入互动 ↗</a>　<a href="https://qqj-ai.github.io/ai-story/newyear-2027/video/">观看 4K ↗</a></td>
 </tr>
 <tr>
-<td width="30%"><a href="https://qqj-ai.github.io/ai-story/"><img src="https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/ai.webp?v=cfa969fc6032" width="260" alt="人工智能的由来与未来"></a></td>
+<td width="30%"><a href="https://qqj-ai.github.io/ai-story/"><img src="https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@08b8a19bbb8de901e64cf0adb07cf818779faae9/.github/gallery/ai.webp?v=cfa969fc6032" width="260" alt="人工智能的由来与未来"></a></td>
 <td width="70%"><a href="https://qqj-ai.github.io/ai-story/"><strong>人工智能的由来与未来</strong></a>　<sub>科技科普 · 01:12</sub><br>
 从识别手写数字到规划回家路线，看看 AI 怎样走进日常生活。<br>
 <a href="https://qqj-ai.github.io/ai-story/">进入互动 ↗</a>　<a href="https://qqj-ai.github.io/ai-story/video/">观看 4K ↗</a></td>
@@ -48,6 +48,6 @@
 </table>
 
 <p align="center">
-  <a href="https://www.relayrouter.app/register?channel=c_v5ynsuqi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/QQJ-ai/ai-story/refs/heads/showcase/.github/gallery/brand-night.png"><img width="152" src="https://qqj-ai.github.io/ai-story/gallery/brand.png" alt="RelayRouter"></picture></a>
+  <a href="https://www.relayrouter.app/register?channel=c_v5ynsuqi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@08b8a19bbb8de901e64cf0adb07cf818779faae9/.github/gallery/brand-night.png"><img width="152" src="https://cdn.jsdelivr.net/gh/QQJ-ai/ai-story@08b8a19bbb8de901e64cf0adb07cf818779faae9/.github/gallery/brand.png" alt="RelayRouter"></picture></a>
   <br><sub>QQJ 制作　·　建议佩戴耳机观看</sub>
 </p>
