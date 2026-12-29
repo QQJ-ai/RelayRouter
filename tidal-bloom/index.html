@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#638cc1">
+<meta name="description" content="拨开水下花园的浮花，沿花藤挑选十二款花束。自由搭配三束花礼，拆读花艺师的来信。互动作品，仅供体验。"><link rel="canonical" href="https://qqj-ai.github.io/RelayRouter/tidal-bloom/"><meta property="og:type" content="website"><meta property="og:url" content="https://qqj-ai.github.io/RelayRouter/tidal-bloom/"><meta property="og:site_name" content="RelayRouter"><meta property="og:title" content="潮汐花室 · Tidal Bloom"><meta property="og:description" content="拨开水下花园的浮花，沿花藤挑选十二款花束。自由搭配三束花礼，拆读花艺师的来信。互动作品，仅供体验。"><meta property="og:image" content="https://qqj-ai.github.io/RelayRouter/tidal-bloom/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<title>潮汐花室 Tidal Bloom — 水下花园与花束商店</title>
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="assets/garden.webp" as="image">
+<link rel="stylesheet" href="b36356dae01cb435.css"><script defer src="lib/three.min.js"></script><script defer src="b5438055aca1fc77.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="spark" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M20 0 C21.8 17 23 18.2 40 20 C23 21.8 21.8 23 20 40 C18.2 23 17 21.8 0 20 C17 18.2 18.2 17 20 0"/></symbol>
+<symbol id="nova" viewBox="0 0 40 40"><path stroke-width=".8" d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6M14 6l12 28M14 34 26 6M6 14l28 12M6 26 34 14"/></symbol>
+<symbol id="flower" viewBox="0 0 40 40"><g fill="currentColor" stroke="none"><path d="M20 1C15 6 12.6 12.8 20 22.7 27.4 12.8 25 6 20 1Zm-15 5c.8 11.9 4.1 16.7 13.6 19C14 19 15.8 12.7 5 6Zm30 0C24.2 12.7 26 19 21.4 25 30.9 22.7 34.2 17.9 35 6Z"/><path d="M.6 17.2c8.8 1.2 8 7.8 19.3 9.4-8.6 3-16.8-1.9-19.3-9.4Zm38.8 0c-8.3 1.1-8.3 7.2-18.8 9.4-.3 3-2.6 5.5-5.4 6.6 6.3.1 9.7-3.8 10.6-5.3 6.6.1 12-4.7 13.6-10.7Z"/><path d="M1 35.5c10-9.3 21 4.8 37.3-5.7C25 45 14.6 30.9 1 35.5Z"/></g></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h18M14 5l7 7-7 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18M5 14l7 7 7-7"/></symbol>
+<symbol id="fullscreen" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+<symbol id="exit" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7.5h16l1 13.8H3zM8 9V6a4 4 0 1 1 8 0v3"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.6 12.6C-2 5.4 7-1 12 6.1 17-1 26 5.4 20.4 12.6Z"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h14"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M3 12h18"/></symbol>
+<symbol id="globe" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><ellipse cx="16" cy="16" rx="7" ry="14"/><path d="M2 16h28M16 2v28M4 9q12 3 24 0M4 23q12-3 24 0"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#catalog">跳到花束商店</a>
+<header id="nav">
+ <nav aria-label="主导航">
+  <button class="hamburger" data-act="menu" aria-label="打开导航"><svg><use href="#menu"/></svg></button>
+  <div class="navlinks"><a href="#garden" class="active">花园</a><a href="#catalog">选购花束</a><button data-act="finder">帮我选花</button><a href="#atelier">花室</a></div>
+  <a href="#garden" class="brand" aria-label="潮汐花室 Tidal Bloom 首页"><svg><use href="#flower"/></svg>潮汐花室</a>
+  <div class="actions">
+    <label class="language"><svg><use href="#globe"/></svg><select id="lang" aria-label="语言"><option value="zh-CN">简</option><option value="zh-TW">繁</option><option value="en">EN</option><option value="ja">JP</option></select></label>
+    <button id="music" aria-label="花园原声" data-act="audio" aria-expanded="false"><span class="soundbar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="soundtext">原声</span></button>
+    <button class="fav-action" data-act="saved" aria-label="我的收藏"><svg><use href="#heart"/></svg></button>
+    <button class="bag-action" data-act="cart" aria-label="打开花袋"><svg><use href="#bag"/></svg><span class="bag-label">花袋</span><span id="count">0</span></button>
+    <button class="full" data-act="full" aria-label="切换全屏"><svg><use href="#fullscreen"/></svg></button>
+  </div>
+ </nav>
+</header>
+<div id="player" role="region" aria-label="花园原声播放器" hidden>
+ <div class="player-top"><span>01 / 01 &nbsp; 花园原声</span><button aria-label="关闭播放器" data-act="audio"><svg><use href="#close"/></svg></button></div>
+ <h3>Slow Current</h3><p>慢潮 &nbsp; / &nbsp; 水波与钢琴</p><div class="wavebox"><div id="wave"></div><input id="seek" type="range" value="0" min="0" max="1000" aria-label="播放位置"></div>
+ <div class="player-bottom"><span id="time">0:00</span><button data-act="play" aria-label="播放或暂停" id="play"></button><span id="duration">0:42</span></div>
+ <audio id="track" src="assets/tide.mp3" loop preload="metadata"></audio>
+</div>
+<main>
+<section id="garden" aria-label="水下花园">
+ <div class="scene" data-sky="0">
+   <div class="sky"></div><div class="land"></div><div class="tint"></div>
+   <canvas id="water" aria-hidden="true"></canvas>
+   <div class="shade"></div>
+   <div class="stage" id="stage">
+     <div class="hero-copy">
+       <h1 lang="en"><span>LESS HURRY</span><em>More Bloom</em></h1>
+       <svg class="spark sp1" viewBox="0 0 40 40"><use href="#spark"/></svg><svg class="spark sp2" viewBox="0 0 40 40"><use href="#spark"/></svg><svg class="spark sp3" viewBox="0 0 40 40"><use href="#spark"/></svg>
+     </div>
+     <div class="chapter" aria-hidden="true"><span>THE FLOWER COLLECTION</span><h2>In <i>Bloom</i></h2><p>花开有时，送给此刻。</p></div>
+     <canvas id="petals" aria-hidden="true"></canvas>
+     <div id="hit"></div>
+   </div>
+   <img class="vine vine1" src="assets/vine.webp" alt=""><img class="vine vine2" src="assets/vine.webp" alt="">
+   <img class="vine vine3" src="assets/vine.webp" alt=""><img class="vine vine4" src="assets/vine.webp" alt="">
+   <div class="edge">
+    <svg class="outline" aria-hidden="true"><path id="outline"/></svg>
+    <div class="subtitle"><b></b><svg><use href="#spark"/></svg><span>TIDAL BLOOM</span></div>
+    <div class="flank left"><svg><use href="#nova"/></svg> <span>水下花园</span></div>
+    <div class="flank right"><span id="weather">晨光 &nbsp; 01 / 03</span><svg><use href="#nova"/></svg></div>
+    <div class="hero-actions">
+      <a href="#catalog" class="go">挑选花束 <svg><use href="#down"/></svg></a>
+      <div class="hint"><span>轻点浮花，遇见一束花</span><svg><use href="#spark"/></svg><span>拖动松手，看它随水上浮</span></div>
+    </div>
+    <div class="moods" aria-label="切换花园光景">
+     <button aria-label="上一种光景" data-act="prev" class="prev"><svg><use href="#arr"/></svg></button>
+     <button id="mood" data-act="next" aria-label="切换花园光景"><svg class="world"><use href="#globe"/></svg><span class="code"></span><span id="moodName">晨光花园</span></button>
+     <button aria-label="下一种光景" data-act="next"><svg><use href="#arr"/></svg></button>
+    </div>
+   </div>
+ </div>
+</section>
+<section id="catalog">
+ <div id="showcase"></div>
+ <div class="catalog" id="collection">
+  <div class="section-heading">
+   <div class="eyebrow"><svg><use href="#flower"/></svg> TIDAL BLOOM FLORIST</div>
+   <h2>花束商店 <em>Flowers</em></h2>
+   <button data-act="finder" class="find"><svg><use href="#spark"/></svg> 不知道送什么？帮我选花 <svg><use href="#arr"/></svg></button>
+  </div>
+  <div class="filters">
+    <div class="categories" role="group" aria-label="送花场景"></div>
+    <div class="tools">
+     <label class="search"><svg><use href="#search"/></svg><input type="search" placeholder="搜花名或花材" aria-label="搜索花名或花材" id="query" maxlength="40"></label>
+     <div class="sort"><select id="order" aria-label="排序"><option value="featured">花艺师精选</option><option value="asc">价格从低到高</option><option value="desc">价格从高到低</option></select></div>
+    </div>
+  </div>
+  <div id="results" role="status" aria-live="polite"></div><div id="products"></div>
+ </div>
+</section>
+<section id="trio"></section>
+<section id="atelier" class="atelier">
+ <div class="studio-photo"><img src="assets/letter.png" width="1254" height="1254" alt="白色花瓣纸信封花盒里盛着浅粉玫瑰、白色小雏菊和蓝色小花，盒前系着细粉缎带" decoding="async"></div>
+ <div class="studio-copy">
+   <div class="letterhead"><span>潮汐花室</span><i></i>FLORAL ATELIER</div>
+   <svg class="postmark" viewBox="0 0 164 94" aria-hidden="true">
+    <defs><path id="letter-ring" d="M86 47a31 31 0 1 1 62 0a31 31 0 1 1 -62 0"/></defs>
+    <path d="M2 40C27 24 49 58 78 42M2 47C27 31 49 65 78 49M2 54C27 38 49 72 78 56"/>
+    <circle cx="117" cy="47" r="42"/><circle cx="117" cy="47" r="26"/>
+    <text><textPath href="#letter-ring" textLength="193">TIDAL BLOOM ✦ TIDAL BLOOM ✦ </textPath></text><use href="#flower" x="98" y="28" width="38" height="38"/>
+   </svg>
+   <div class="letter-title"><span lang="en" aria-hidden="true">With love,</span><h2>见花如面</h2></div>
+   <div class="letter-body">
+    <p>我们在每束花里，留几朵还没开的花苞。</p>
+    <p>这样，拆开丝带的第二天，还有花在等你。</p>
+   </div>
+   <button class="letter-link" data-act="finder">为我选一束 <span><svg><use href="#arr"/></svg></span></button>
+ </div>
+</section>
+<section class="faq" id="help">
+ <h2>订花须知 <em>Notes</em></h2>
+ <div>
+ <details><summary>可以预约哪一天收花？</summary><p>可选明天起 30 天内的日期，每天有三个时段。无需即时送达的花礼，建议提前几天安排，留足花材准备时间。</p></details>
+ <details><summary>如何配送或自取？</summary><p>同城配送每单 ¥18，到店自取免运费。当前为本地预览，配送范围、自取地址和实际接单时间须由花室上线时确认。</p></details>
+ <details><summary>花束会和图片一样吗？</summary><p>每朵花的姿态不同，配花也会随季节变化。页面为花束效果示意，主花和色系以花艺师最终确认为准。</p></details>
+ <details><summary>收花后怎么养护？</summary><p>拆掉保水袋，用干净的花剪斜剪根部约 2 厘米，去掉水线以下的叶片，插入清洁花瓶。勤换水，避免暴晒与空调直吹。</p></details>
+ </div>
+</section>
+</main>
+<footer><a class="footname" href="#garden"><svg><use href="#flower"/></svg>Tidal Bloom</a><div><a href="#catalog">花束商店</a><button data-act="saved">我的收藏</button><a href="#help">订花须知</a><button data-act="orders">预约记录</button></div><a href="#garden">回到花园 ↑</a></footer>
+<dialog id="drawer" aria-label="花室服务"><div id="panel"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
